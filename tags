@@ -1,0 +1,219 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_PROGRAM_AUTHOR	Darren Hiebert	/dhiebert@users.sourceforge.net/
+!_TAG_PROGRAM_NAME	Exuberant Ctags	//
+!_TAG_PROGRAM_URL	http://ctags.sourceforge.net	/official site/
+!_TAG_PROGRAM_VERSION	5.9~svn20110310	//
+HappyFaces	GAhappyfaces.h	/^  HappyFaces(grid_t start = 0) : _current(start) {};$/;"	f	class:HappyFaces
+HappyFaces	GAhappyfaces.h	/^class HappyFaces : public mg_GA::fitness_base<int,50> { \/\/ GA version with a 50-move sequence$/;"	c
+PC_RANK	GApopulation.h	/^    PC_RANK,$/;"	e	enum:mg_GA::population_control_list
+PC_REPLACE	GApopulation.h	/^    PC_REPLACE,$/;"	e	enum:mg_GA::population_control_list
+PC_USER0	GApopulation.h	/^    PC_USER0 = 1000,$/;"	e	enum:mg_GA::population_control_list
+PC_USER1	GApopulation.h	/^    PC_USER1,$/;"	e	enum:mg_GA::population_control_list
+PC_USER2	GApopulation.h	/^    PC_USER2,$/;"	e	enum:mg_GA::population_control_list
+PC_USER3	GApopulation.h	/^    PC_USER3,$/;"	e	enum:mg_GA::population_control_list
+PC_USER4	GApopulation.h	/^    PC_USER4,$/;"	e	enum:mg_GA::population_control_list
+PC_USER5	GApopulation.h	/^    PC_USER5,$/;"	e	enum:mg_GA::population_control_list
+PC_USER6	GApopulation.h	/^    PC_USER6,$/;"	e	enum:mg_GA::population_control_list
+PC_USER7	GApopulation.h	/^    PC_USER7,$/;"	e	enum:mg_GA::population_control_list
+PC_USER8	GApopulation.h	/^    PC_USER8,$/;"	e	enum:mg_GA::population_control_list
+PC_USER9	GApopulation.h	/^    PC_USER9$/;"	e	enum:mg_GA::population_control_list
+SM_RANDOM	GApopulation.h	/^    SM_RANDOM,$/;"	e	enum:mg_GA::selection_method_list
+SM_RANK	GApopulation.h	/^    SM_RANK,$/;"	e	enum:mg_GA::selection_method_list
+SM_ROULETTE	GApopulation.h	/^    SM_ROULETTE,$/;"	e	enum:mg_GA::selection_method_list
+SM_SUS	GApopulation.h	/^    SM_SUS,$/;"	e	enum:mg_GA::selection_method_list
+SM_TOURNAMENT	GApopulation.h	/^    SM_TOURNAMENT,$/;"	e	enum:mg_GA::selection_method_list
+SM_USER0	GApopulation.h	/^    SM_USER0 = 1000,$/;"	e	enum:mg_GA::selection_method_list
+SM_USER1	GApopulation.h	/^    SM_USER1,$/;"	e	enum:mg_GA::selection_method_list
+SM_USER2	GApopulation.h	/^    SM_USER2,$/;"	e	enum:mg_GA::selection_method_list
+SM_USER3	GApopulation.h	/^    SM_USER3,$/;"	e	enum:mg_GA::selection_method_list
+SM_USER4	GApopulation.h	/^    SM_USER4,$/;"	e	enum:mg_GA::selection_method_list
+SM_USER5	GApopulation.h	/^    SM_USER5,$/;"	e	enum:mg_GA::selection_method_list
+SM_USER6	GApopulation.h	/^    SM_USER6,$/;"	e	enum:mg_GA::selection_method_list
+SM_USER7	GApopulation.h	/^    SM_USER7,$/;"	e	enum:mg_GA::selection_method_list
+SM_USER8	GApopulation.h	/^    SM_USER8,$/;"	e	enum:mg_GA::selection_method_list
+SM_USER9	GApopulation.h	/^    SM_USER9$/;"	e	enum:mg_GA::selection_method_list
+SM_WANDER	GApopulation.h	/^    SM_WANDER,$/;"	e	enum:mg_GA::selection_method_list
+SORT_ASCENDING	GApopulation.h	/^  const bool SORT_ASCENDING = false;$/;"	m	namespace:mg_GA
+SORT_DESCENDING	GApopulation.h	/^  const bool SORT_DESCENDING = true;$/;"	m	namespace:mg_GA
+_GAFITNESS_H	GAfitness.h	19;"	d
+_GAHAPPYFACES_H	GAhappyfaces.h	33;"	d
+__GACHROMOSOME_H__	GAchromosome.h	29;"	d
+__GAPOPULATION_H__	GApopulation.h	19;"	d
+__GASUS_H__	GAsus.h	6;"	d
+__MGalgo_h__	MGalgo.h	9;"	d
+_autosort	GApopulation.h	/^    bool _autosort;$/;"	m	class:mg_GA::population
+_chrom_mutation_rate	GApopulation.h	/^    double _chrom_mutation_rate;$/;"	m	class:mg_GA::population
+_chrom_t	GAchromosome.h	/^      typedef _CTYPE _chrom_t[_Csize];$/;"	t	class:mg_GA::chromosome
+_chromosome	GAchromosome.h	/^      _chrom_t _chromosome;$/;"	m	class:mg_GA::chromosome
+_crossfunc	GAchromosome.h	/^      crossover_base<_CTYPE, _Csize> * _crossfunc;$/;"	m	class:mg_GA::chromosome
+_crossover_rate	GApopulation.h	/^    double _mutation_rate, _crossover_rate, _population_crossover_rate;$/;"	m	class:mg_GA::population
+_current	GAhappyfaces.h	/^  grid_t _current;$/;"	m	class:HappyFaces
+_fitfunc	GAchromosome.h	/^      fitness_base<_CTYPE,_Csize> * _fitfunc;$/;"	m	class:mg_GA::chromosome
+_fitness	GAchromosome.h	/^    double _fitness;$/;"	m	class:mg_GA::chrom_cached_lazy
+_fitness_sum	GApopulation.h	/^    } _fitness_sum; $/;"	m	class:mg_GA::population	typeref:struct:mg_GA::population::add_fitness
+_fitnesses	GAsus.h	/^    rowdata _fitnesses;$/;"	m	class:mg_GA::sus_search
+_generation	GApopulation.h	/^    int _generation;$/;"	m	class:mg_GA::population
+_isvalid	GAchromosome.h	/^    bool _isvalid;$/;"	m	class:mg_GA::chrom_cached_lazy
+_max_fitness	GApopulation.h	/^    double _max_fitness;$/;"	m	class:mg_GA::population
+_mrate	GAchromosome.h	/^      double _mrate;$/;"	m	class:mg_GA::chromosome
+_mutatefunc	GAchromosome.h	/^      mutate_base<_CTYPE, _Csize> * _mutatefunc;$/;"	m	class:mg_GA::chromosome
+_mutation_rate	GApopulation.h	/^    double _mutation_rate, _crossover_rate, _population_crossover_rate;$/;"	m	class:mg_GA::population
+_npopulations	GApopulation.h	/^    int _npopulations; \/\/ Number of populations, = 1 for now$/;"	m	class:mg_GA::population
+_population	GApopulation.h	/^    pop_t _population;$/;"	m	class:mg_GA::population
+_population_array	GApopulation.h	/^    chrom_t * _population_array;$/;"	m	class:mg_GA::population_array
+_population_control	GApopulation.h	/^    population_control_t _population_control;$/;"	m	class:mg_GA::population
+_population_crossover_rate	GApopulation.h	/^    double _mutation_rate, _crossover_rate, _population_crossover_rate;$/;"	m	class:mg_GA::population
+_population_size	GApopulation.h	/^    long _population_size;$/;"	m	class:mg_GA::population
+_row	GAsus.h	/^       std::map<double,int> _row;$/;"	m	class:mg_GA::sus_search::sus_row
+_sc_cumul_fitns	GApopulation.h	/^    std::vector<double> _sc_cumul_fitns;$/;"	m	class:mg_GA::population
+_sc_sum_fitness	GApopulation.h	/^    double _sc_sum_fitness;$/;"	m	class:mg_GA::population
+_sc_suss	GApopulation.h	/^    sus_search _sc_suss;$/;"	m	class:mg_GA::population
+_scale	GAsus.h	/^    float _scale;$/;"	m	class:mg_GA::sus_search
+_selection_method	GApopulation.h	/^    selection_method_t _selection_method;$/;"	m	class:mg_GA::population
+_verb	GApopulation.h	/^    int _verb;$/;"	m	class:mg_GA::population
+_verb_step	GApopulation.h	/^    int _verb_step;$/;"	m	class:mg_GA::population
+add	GAsus.h	/^       void add(double freq, int idx) { _row.insert(std::pair<double,int>(idx,freq)); };$/;"	f	class:mg_GA::sus_search::sus_row
+add_fitness	GApopulation.h	/^    struct add_fitness : public std::binary_function<double, chrom_t, double> {$/;"	s	class:mg_GA::population
+all_happy	GAhappyfaces.h	/^  bool all_happy() {return (_current == (1<<25)-1); };$/;"	f	class:HappyFaces
+all_sad	GAhappyfaces.h	/^  bool all_sad() {return (_current == 0); };$/;"	f	class:HappyFaces
+allpointx	GAchromosome.h	/^  struct allpointx: public crossover_base<_Ctype,_Csize> {$/;"	s	namespace:mg_GA
+arg_func	GAchromosome.h	/^  void arg_func(double ff(T * i) ) {} ;$/;"	f	namespace:mg_GA
+bf6	GAfitness.h	/^  struct bf6 : public fitness_base<_Ctype,_Csize>{$/;"	s	namespace:mg_GA
+binary_search	MGalgo.h	/^     inline int binary_search(T target, std::vector<T> li, bool recurse=false) {$/;"	f	namespace:mgtl
+binary_search	MGalgo.h	/^   inline const int binary_search(const T target, typename std::vector<T>::iterator start, typename std::vector<T>::iterator end) {$/;"	f	namespace:mgtl
+binary_search	MGalgo.h	/^   inline const int binary_search(const T target, typename std::vector<T>::iterator start, typename std::vector<T>::iterator end, typename std::vector<T>::iterator result) {$/;"	f	namespace:mgtl
+binary_search_norecurse	MGalgo.h	/^     int binary_search_norecurse(T target, std::vector<T>& li, int start, int end) {$/;"	f	namespace:mgtl
+binary_search_recurse	MGalgo.h	/^     int binary_search_recurse(T target, std::vector<T> li, int start, int end) {$/;"	f	namespace:mgtl
+bool2double	GAfitness.h	/^  double bool2double(bool * barray, unsigned int size, double min, double max) {$/;"	f	namespace:mg_GA
+bool2long	GAfitness.h	/^  unsigned long bool2long(bool * barray, unsigned int size)$/;"	f	namespace:mg_GA
+calcfitness	GAchromosome.h	/^      double calcfitness() { double result = (*_fitfunc)(_chromosome); return result; \/* assert(_crossfunc!=NULL); *\/ };$/;"	f	class:mg_GA::chromosome
+chrom_cached_lazy	GAchromosome.h	/^    chrom_cached_lazy(fitness_base<_Ctype,_Csize>* ff, crossover_base<_Ctype,_Csize> * xf, mutate_base<_Ctype,_Csize> * mf, double mr = 0.01) : _isvalid(false) {this->_mrate = mr; this->_fitfunc = ff; this->_crossfunc = xf; this->_mutatefunc = mf; \/* assert(_crossfunc!=NULL); assert(_mutatefunc!=NULL); *\/ this->init_chrom(); };$/;"	f	class:mg_GA::chrom_cached_lazy
+chrom_cached_lazy	GAchromosome.h	/^  class chrom_cached_lazy : public chromosome<_Ctype, _Csize, _Maxval>$/;"	c	namespace:mg_GA
+chromosome	GAchromosome.h	/^      chromosome() {} ; \/\/ Disable default constructor$/;"	f	class:mg_GA::chromosome
+chromosome	GAchromosome.h	/^      chromosome(_chrom_t& chrom, fitness_base<_CTYPE,_Csize> * ff, crossover_base<_CTYPE,_Csize> * xf, mutate_base<_CTYPE,_Csize> * mf, double mrate = 0.01) : _mrate(mrate), _fitfunc(ff), _mutatefunc(mf), _crossfunc(xf) { \/* assert(_crossfunc!=NULL); assert(_mutatefunc!=NULL); *\/ std::copy(chrom, chrom+_Csize, _chromosome); set_sep(); };$/;"	f	class:mg_GA::chromosome
+chromosome	GAchromosome.h	/^      chromosome(fitness_base<_CTYPE,_Csize>* ff, crossover_base<_CTYPE,_Csize> * xf, mutate_base<_CTYPE,_Csize> * mf, double mrate = 0.01) : _mrate(mrate), _fitfunc(ff), _mutatefunc(mf), _crossfunc(xf) { \/* assert(_crossfunc!=NULL); assert(_mutatefunc!=NULL); *\/ init_chrom(); };$/;"	f	class:mg_GA::chromosome
+chromosome	GAchromosome.h	/^    class chromosome {$/;"	c	namespace:mg_GA
+chromosome_bitarray	chromosome_bitarray.cpp	/^chromosome_bitarray::chromosome_bitarray(){$/;"	f	class:chromosome_bitarray
+construct_data	GAsus.h	/^    void construct_data(fitdata& input)$/;"	f	class:mg_GA::sus_search
+count_happy	GAhappyfaces.cpp	/^int HappyFaces::count_happy() {$/;"	f	class:HappyFaces
+count_sad	GAhappyfaces.h	/^  int count_sad() {return 25-count_happy();};$/;"	f	class:HappyFaces
+crossover_base	GAchromosome.h	/^  struct crossover_base {$/;"	s	namespace:mg_GA
+difftimeb	main.cpp	/^int difftimeb(timeb *late, timeb *early, timeb *result)$/;"	f
+dj1	GAfitness.h	/^  struct dj1 : public fitness_base<_Ctype,_Csize>{$/;"	s	namespace:mg_GA
+dj2	GAfitness.h	/^  struct dj2 : public fitness_base<_Ctype,_Csize>{$/;"	s	namespace:mg_GA
+dj3	GAfitness.h	/^  struct dj3 : public fitness_base<_Ctype,_Csize>{$/;"	s	namespace:mg_GA
+f	GAchromosome.h	/^      double f() {return calcfitness(); } ;$/;"	f	class:mg_GA::chromosome
+f	GAchromosome.h	/^    double f() {if (!_isvalid) {_fitness = this->calcfitness(); _isvalid = true;} return _fitness; };$/;"	f	class:mg_GA::chrom_cached_lazy
+first	GApopulation.h	/^    chrom_t first() {$/;"	f	class:mg_GA::population
+fitdata	GAsus.h	/^    typedef std::vector<double> fitdata;$/;"	t	class:mg_GA::sus_search
+fitness_base	GAchromosome.h	/^  struct fitness_base {$/;"	s	namespace:mg_GA
+fitness_distribution	GApopulation.h	/^    std::vector<double> fitness_distribution() {$/;"	f	class:mg_GA::population
+fitness_redistribution	GApopulation.h	/^    std::vector<double> fitness_redistribution(std::vector<double> fitnesses) { $/;"	f	class:mg_GA::population
+get_type	GAchromosome.h	/^std::string get_type() {$/;"	f
+getchrom	GAchromosome.h	/^      _CTYPE* getchrom() { return _chromosome; };$/;"	f	class:mg_GA::chromosome
+grid_t	GAhappyfaces.h	/^typedef int grid_t; \/\/ Where grid contains at least 25 boolean values$/;"	t
+himm	GAfitness.h	/^  struct himm : public fitness_base<_Ctype,_Csize>{$/;"	s	namespace:mg_GA
+init_chrom	GAchromosome.h	/^      void init_chrom() {for(int i=0; i<_Csize; i++) _chromosome[i] = rand() % _Numvals; \/* assert(_crossfunc!=NULL); *\/ set_sep();};$/;"	f	class:mg_GA::chromosome
+initialise	GApopulation.h	/^      void initialise(fitness_base<_Ctype,_Csize> * fitfunc, crossover_base<_Ctype,_Csize> * crossfunc)$/;"	f	class:mg_GA::population_array
+initialise	GApopulation.h	/^    void initialise(fitness_base<_Ctype,_Csize> * fitfunc, crossover_base<_Ctype,_Csize> * crossfunc, mutate_base<_Ctype,_Csize> * mutfunc)$/;"	f	class:mg_GA::population
+is_true	GAchromosome.h	/^template<typename T> std::string is_true(std::string truestr, std::string falsestr, std::__false_type) { return falsestr; };$/;"	f
+is_true	GAchromosome.h	/^template<typename T> std::string is_true(std::string truestr, std::string falsestr, std::__true_type) { return truestr; };$/;"	f
+last	GApopulation.h	/^    chrom_t last() {$/;"	f	class:mg_GA::population
+main	ascii_test.cpp	/^int main(int argc, char *argv[])$/;"	f
+main	happyfacessolution.cpp	/^int main(int argc, char **argv)$/;"	f
+main	main.cpp	/^int main(int argc, char *argv[])$/;"	f
+main	testMGalgo.cpp	/^int main(int argc, char *argv[])$/;"	f
+main	test_GAsus.cpp	/^int main(int argc, char **argv)$/;"	f
+main	testhappyfaces.cpp	/^int main(int argc, char **argv)$/;"	f
+make_move	GAhappyfaces.cpp	/^int HappyFaces::make_move(unsigned int square) $/;"	f	class:HappyFaces
+make_move	GAhappyfaces.cpp	/^int HappyFaces::make_move(unsigned int x, unsigned int y) $/;"	f	class:HappyFaces
+max	GApopulation.h	/^    double max() { return max_chrom().f(); };$/;"	f	class:mg_GA::population
+max_chrom	GApopulation.h	/^    chrom_t max_chrom() {$/;"	f	class:mg_GA::population
+max_n	GAfitness.h	/^  struct max_n : public fitness_base<_Ctype,_Csize>{$/;"	s	namespace:mg_GA
+maxones	GAchromosome.h	/^  struct maxones : public fitness_base<_Ctype,_Csize>{$/;"	s	namespace:mg_GA
+merge_chrom	GAchromosome.h	/^      void merge_chrom(_chrom_t first, _chrom_t second, _chrom_t result) { \/* assert(_crossfunc!=NULL); *\/ (*_crossfunc)(first, second, result); \/* assert(_crossfunc!=NULL); *\/ };$/;"	f	class:mg_GA::chromosome
+mg_GA	GAchromosome.h	/^namespace mg_GA {$/;"	n
+mg_GA	GAfitness.h	/^namespace mg_GA {$/;"	n
+mg_GA	GApopulation.h	/^namespace mg_GA {$/;"	n
+mg_GA	GAsus.h	/^namespace mg_GA {$/;"	n
+mgtl	MGalgo.h	/^namespace mgtl { \/\/ Mildly Generic Template Library$/;"	n
+min	GApopulation.h	/^    double min() { return min_chrom().f(); };$/;"	f	class:mg_GA::population
+min_chrom	GApopulation.h	/^    chrom_t min_chrom() {$/;"	f	class:mg_GA::population
+moves	GAhappyfaces.cpp	/^grid_t HappyFaces::moves[25] = {$/;"	m	class:HappyFaces	file:
+moves	GAhappyfaces.h	/^  static grid_t moves[25]; \/\/ List of possible moves$/;"	m	class:HappyFaces
+mutate	GAchromosome.h	/^      void mutate() { (*_mutatefunc)(_chromosome, _mrate); }; $/;"	f	class:mg_GA::chromosome
+mutate	GApopulation.h	/^    void mutate() {$/;"	f	class:mg_GA::population
+mutate_base	GAchromosome.h	/^  struct mutate_base {$/;"	s	namespace:mg_GA
+offset	GAfitness.h	/^  const double offset = 0.053;$/;"	m	namespace:mg_GA
+onepointx	GAchromosome.h	/^  struct onepointx: public crossover_base<_Ctype,_Csize> {$/;"	s	namespace:mg_GA
+operator ()	GAchromosome.h	/^     _Ctype * operator()(_Ctype chrom[_Csize], float mr) {$/;"	f	struct:mg_GA::random_mutate
+operator ()	GAchromosome.h	/^    _Ctype * operator()(_Ctype chrom_one[_Csize], _Ctype chrom_two[_Csize], _Ctype result[_Csize]) {$/;"	f	struct:mg_GA::allpointx
+operator ()	GAchromosome.h	/^    _Ctype * operator()(_Ctype chrom_one[_Csize], _Ctype chrom_two[_Csize], _Ctype result[_Csize]) {$/;"	f	struct:mg_GA::onepointx
+operator ()	GAchromosome.h	/^    _Ctype * operator()(_Ctype chrom_one[_Csize], _Ctype chrom_two[_Csize], _Ctype result[_Csize]) {$/;"	f	struct:mg_GA::twopointx
+operator ()	GAchromosome.h	/^    double operator()(_Ctype chrom[_Csize]) {$/;"	f	struct:mg_GA::maxones
+operator ()	GAfitness.h	/^    double operator()(_Ctype chrom[_Csize]) {$/;"	f	struct:mg_GA::bf6
+operator ()	GAfitness.h	/^    double operator()(_Ctype chrom[_Csize]) {$/;"	f	struct:mg_GA::dj1
+operator ()	GAfitness.h	/^    double operator()(_Ctype chrom[_Csize]) {$/;"	f	struct:mg_GA::dj2
+operator ()	GAfitness.h	/^    double operator()(_Ctype chrom[_Csize]) {$/;"	f	struct:mg_GA::dj3
+operator ()	GAfitness.h	/^    double operator()(_Ctype chrom[_Csize]) {$/;"	f	struct:mg_GA::himm
+operator ()	GAfitness.h	/^    double operator()(_Ctype chrom[_Csize]) {$/;"	f	struct:mg_GA::max_n
+operator ()	GAhappyfaces.cpp	/^double HappyFaces::operator()(int chrom[50])$/;"	f	class:HappyFaces
+operator ()	GApopulation.h	/^       double operator()(double total, chrom_t C) { $/;"	f	struct:mg_GA::population::add_fitness
+operator +	GAchromosome.h	/^      chromosome operator+(chromosome second) { _chrom_t result; \/* assert(_crossfunc!=NULL); *\/ merge_chrom(_chromosome,second._chromosome,result); return chromosome(result,_fitfunc,_crossfunc,_mutatefunc); };$/;"	f	class:mg_GA::chromosome
+operator +	GAchromosome.h	/^    chrom_cached_lazy operator+(chrom_cached_lazy second) {\/* assert(_crossfunc!=NULL); *\/ chrom_cached_lazy newc(this->_fitfunc, this->_crossfunc, this->_mutatefunc, this->_mrate); this->merge_chrom(this->_chromosome, second._chromosome, newc._chromosome); return newc; };$/;"	f	class:mg_GA::chrom_cached_lazy
+operator <	GAchromosome.h	/^      static bool operator<(chromosome<_CTYPE,_Csize,_Numvals> first, chromosome<_CTYPE,_Csize,_Numvals> second) { return first.f() < second.f(); };$/;"	f	namespace:mg_GA
+operator <<	main.cpp	/^ostream& operator<<(ostream& stream, timeb& time)$/;"	f
+operator <=	GAchromosome.h	/^      static bool operator<=(chromosome<_CTYPE,_Csize,_Numvals> first, chromosome<_CTYPE,_Csize,_Numvals> second) { return first.f() <= second.f(); };$/;"	f	namespace:mg_GA
+operator >	GAchromosome.h	/^      static bool operator>(chromosome<_CTYPE,_Csize,_Numvals> first, chromosome<_CTYPE,_Csize,_Numvals> second) { return first.f() > second.f(); };$/;"	f	namespace:mg_GA
+operator >=	GAchromosome.h	/^      static bool operator>=(chromosome<_CTYPE,_Csize,_Numvals> first, chromosome<_CTYPE,_Csize,_Numvals> second) { return first.f() >= second.f(); };$/;"	f	namespace:mg_GA
+operator []	GAchromosome.h	/^      bool operator[](size_t __pos) {return _chromosome[__pos]; };$/;"	f	class:mg_GA::chromosome
+operator ~	GAchromosome.h	/^      chromosome operator~() { mutate(); return *this; };$/;"	f	class:mg_GA::chromosome
+operator ~	GAchromosome.h	/^    chrom_cached_lazy operator~() {this->mutate(); _isvalid = false; return *this;}$/;"	f	class:mg_GA::chrom_cached_lazy
+pop_t	GApopulation.h	/^    typedef chrom_t pop_t[PSIZE];$/;"	t	class:mg_GA::population_array
+pop_t	GApopulation.h	/^    typedef std::vector<chrom_t> pop_t;$/;"	t	class:mg_GA::population
+population	GApopulation.h	/^    population(double popmrate = 0.01, double chrommrate = 0.1,$/;"	f	class:mg_GA::population
+population	GApopulation.h	/^  class population {$/;"	c	namespace:mg_GA
+population_array	GApopulation.h	/^    population_array(double popmrate = 0.01, double chrommrate = 0.1,$/;"	f	class:mg_GA::population_array
+population_array	GApopulation.h	/^  class population_array : public population<chrom_t> {$/;"	c	namespace:mg_GA
+population_control_list	GApopulation.h	/^  enum population_control_list {$/;"	g	namespace:mg_GA
+population_control_t	GApopulation.h	/^  typedef enum population_control_list population_control_t;$/;"	t	namespace:mg_GA	typeref:enum:mg_GA::population_control_list
+prepare	GApopulation.h	/^    void prepare() {$/;"	f	class:mg_GA::population
+print_time	main.cpp	/^inline void print_time(const T text, const timeb& time, std::ostream& out = cout)$/;"	f
+rand_less	GApopulation.h	/^    bool rand_less(float select_rate) {$/;"	f	class:mg_GA::population
+random_mutate	GAchromosome.h	/^  struct random_mutate: public mutate_base<_Ctype, _Csize> {$/;"	s	namespace:mg_GA
+reset	GAsus.h	/^    void reset() { _fitnesses.clear(); };$/;"	f	class:mg_GA::sus_search
+rowdata	GAsus.h	/^    typedef std::vector<sus_row> rowdata;$/;"	t	class:mg_GA::sus_search
+rowend	GAsus.h	/^       int rowstart, rowend;$/;"	m	class:mg_GA::sus_search::sus_row
+rowstart	GAsus.h	/^       int rowstart, rowend;$/;"	m	class:mg_GA::sus_search::sus_row
+run	GApopulation.h	/^    void run(int ngenerations) { \/\/ as above but with loops$/;"	f	class:mg_GA::population
+run_once	GApopulation.h	/^    void run_once() {$/;"	f	class:mg_GA::population
+run_once_rank	GApopulation.h	/^    void run_once_rank(int N) {			\/\/ one generation = (0 < N <= psize) crossovers$/;"	f	class:mg_GA::population
+run_once_replace	GApopulation.h	/^    void run_once_replace() { \/\/ one generation = psize crossovers$/;"	f	class:mg_GA::population
+search	GAsus.h	/^       int search(double target_freq) { return (_row.lower_bound(target_freq)->second); };$/;"	f	class:mg_GA::sus_search::sus_row
+search_data	GAsus.h	/^    int search_data(double target)$/;"	f	class:mg_GA::sus_search
+select_chromosome	GApopulation.h	/^    chrom_t select_chromosome() {$/;"	f	class:mg_GA::population
+selection_method_list	GApopulation.h	/^  enum selection_method_list {$/;"	g	namespace:mg_GA
+selection_method_t	GApopulation.h	/^  typedef enum selection_method_list selection_method_t;$/;"	t	namespace:mg_GA	typeref:enum:mg_GA::selection_method_list
+sep	GAchromosome.h	/^      char sep[2];$/;"	m	class:mg_GA::chromosome
+set_fitfunc	GAchromosome.h	/^      void set_fitfunc(fitness_base<_CTYPE,_Csize>* ff) {_fitfunc = ff; \/* assert(_crossfunc!=NULL); *\/ } ;$/;"	f	class:mg_GA::chromosome
+set_sep	GAchromosome.h	/^      void set_sep() {sep[1] = '\\0'; if ((_Numvals < 10) && (_Numvals > 0)) sep[0] = '\\0'; else sep[0] = '-'; \/* assert(_crossfunc!=NULL); *\/ } ;$/;"	f	class:mg_GA::chromosome
+setverbose	GApopulation.h	/^    void setverbose(int verbose, int step_size = 10) {$/;"	f	class:mg_GA::population
+showchrom	GAchromosome.h	/^      std::string showchrom() { std::strstream out; for(int i=0; i<_Csize; i++) { out << _chromosome[i] << sep; }; out << '\\0'; \/* assert(_crossfunc!=NULL); *\/ return out.str(); };$/;"	f	class:mg_GA::chromosome
+showfitness	GApopulation.h	/^    std::string showfitness() {$/;"	f	class:mg_GA::population
+sort	GApopulation.h	/^    void sort(bool dir=SORT_ASCENDING) {$/;"	f	class:mg_GA::population
+sq	GAfitness.h	/^    T sq(T x) {$/;"	f	namespace:mg_GA
+sus_row	GAsus.h	/^       sus_row(int _start = 0, int _end = 0) : rowstart(_start),rowend(_end) {};$/;"	f	class:mg_GA::sus_search::sus_row
+sus_row	GAsus.h	/^    class sus_row {$/;"	c	class:mg_GA::sus_search
+sus_search	GAsus.h	/^    sus_search(double scaling = 1.0) : _scale(scaling) { _fitnesses.reserve(2000); };$/;"	f	class:mg_GA::sus_search
+sus_search	GAsus.h	/^ class sus_search {$/;"	c	namespace:mg_GA
+test_chrom	main.cpp	/^void test_chrom()$/;"	f
+testpop	main.cpp	/^void testpop(int nruns, double popmrate, double chrommrate, double crate, long psize, mg_GA::population_control_t pc, mg_GA::selection_method_t sm, int npops = 1, double popcrate = 0, int verbose = 0, int step_size = 10)$/;"	f
+to_string	GAhappyfaces.cpp	/^std::string HappyFaces::to_string(grid_t &grid)$/;"	f	class:HappyFaces
+to_string	GAhappyfaces.h	/^  std::string to_string() {return to_string(_current); };$/;"	f	class:HappyFaces
+tostring	GAchromosome.h	/^      std::string tostring() { std::strstream out; out << '<' << get_type<_CTYPE>() << ", " << _Csize << ">" << " chromosome" << '\\0'; \/* assert(_crossfunc!=NULL); *\/ return out.str(); };$/;"	f	class:mg_GA::chromosome
+total_fitness	GApopulation.h	/^    double total_fitness() { $/;"	f	class:mg_GA::population
+twopointx	GAchromosome.h	/^  struct twopointx: public crossover_base<_Ctype,_Csize> {$/;"	s	namespace:mg_GA
+~chromosome	GAchromosome.h	/^      ~chromosome() {};$/;"	f	class:mg_GA::chromosome
+~chromosome_bitarray	chromosome_bitarray.cpp	/^chromosome_bitarray::~chromosome_bitarray(){$/;"	f	class:chromosome_bitarray
+~population	GApopulation.h	/^    ~population() { };$/;"	f	class:mg_GA::population
